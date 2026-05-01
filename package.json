@@ -1,0 +1,13 @@
+{
+  "name": "chatblink-clone",
+  "version": "1.0.0",
+  "description": "A random chat application similar to ChatBlink",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2"
+  }
+}
